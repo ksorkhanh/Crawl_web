@@ -1,0 +1,77 @@
+# ===== DaNang Food Search - Main Configuration =====
+
+project:
+  name: "DaNang Food Search"
+  version: "1.0.0"
+  description: "AI Multimodal Restaurant Finder for Da Nang"
+
+# Dataset settings
+dataset:
+  raw_dir: "dataset/raw"
+  processed_dir: "dataset/processed"
+  images_dir: "dataset/images"
+  max_images_per_restaurant: 5
+  image_max_size: 512  # Max dimension in pixels
+
+# Crawling settings
+crawler:
+  base_url: "https://www.foody.vn"
+  city: "da-nang"
+  city_id: 218  # Foody city ID for Da Nang
+  delay_seconds: 3
+  max_restaurants: 1000
+  timeout_seconds: 30
+  headless: true
+
+# CLIP model settings
+clip:
+  model_name: "ViT-B/32"
+  device: "cpu"  # "cpu" or "cuda"
+  batch_size: 32
+
+# Embedding settings
+embeddings:
+  dir: "embeddings"
+  text_file: "text_embeddings.npy"
+  image_file: "image_embeddings.npy"
+  metadata_file: "metadata.json"
+
+# Search settings
+search:
+  top_k: 10
+  min_similarity: 0.1
+
+# App settings
+app:
+  title: "🍜 DaNang Food Search"
+  subtitle: "Tìm quán ăn Đà Nẵng bằng AI"
+  port: 8501
+  results_per_row: 3
+
+# Districts in Da Nang
+districts:
+  - "Hải Châu"
+  - "Thanh Khê"
+  - "Sơn Trà"
+  - "Ngũ Hành Sơn"
+  - "Liên Chiểu"
+  - "Cẩm Lệ"
+  - "Hòa Vang"
+
+# Restaurant categories
+categories:
+  - "Quán ăn"
+  - "Nhà hàng"
+  - "Cafe"
+  - "Quán nhậu"
+  - "Bánh mì"
+  - "Bún/Phở"
+  - "Cơm"
+  - "Hải sản"
+  - "Lẩu"
+  - "Pizza/Burger"
+  - "Trà sữa"
+  - "Kem/Dessert"
+  - "Chay"
+  - "BBQ/Nướng"
+  - "Buffet"

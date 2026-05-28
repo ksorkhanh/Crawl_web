@@ -1,0 +1,117 @@
+{
+  "version": "1.0.0",
+  "description": "Dataset schema for DaNang Food Search - POI multimodal dataset",
+  "restaurant": {
+    "restaurant_id": {
+      "type": "string",
+      "description": "Unique identifier (e.g., 'dn_a1b2c3d4')",
+      "required": true
+    },
+    "name": {
+      "type": "string",
+      "description": "Restaurant name",
+      "required": true
+    },
+    "address": {
+      "type": "string",
+      "description": "Full street address",
+      "required": true
+    },
+    "district": {
+      "type": "string",
+      "description": "District in Da Nang",
+      "required": true,
+      "enum": ["Hải Châu", "Thanh Khê", "Sơn Trà", "Ngũ Hành Sơn", "Liên Chiểu", "Cẩm Lệ", "Hòa Vang"]
+    },
+    "latitude": {
+      "type": "float",
+      "description": "GPS latitude",
+      "required": false
+    },
+    "longitude": {
+      "type": "float",
+      "description": "GPS longitude",
+      "required": false
+    },
+    "category": {
+      "type": "string",
+      "description": "Primary category",
+      "required": true
+    },
+    "cuisines": {
+      "type": "array[string]",
+      "description": "List of cuisine types",
+      "required": false
+    },
+    "price_range": {
+      "type": "string",
+      "description": "Price range (e.g., '50k - 150k')",
+      "required": false
+    },
+    "rating": {
+      "type": "float",
+      "description": "Rating score (0-10)",
+      "required": true
+    },
+    "review_count": {
+      "type": "integer",
+      "description": "Number of reviews",
+      "required": false
+    },
+    "opening_hours": {
+      "type": "string",
+      "description": "Opening hours (e.g., '07:00 - 22:00')",
+      "required": false
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description of the restaurant",
+      "required": true
+    },
+    "tags": {
+      "type": "array[string]",
+      "description": "Tags/features (e.g., ['wifi', 'view đẹp'])",
+      "required": false
+    },
+    "reviews": {
+      "type": "array[object]",
+      "description": "Top reviews with text and rating",
+      "required": false
+    },
+    "menu_items": {
+      "type": "array[object]",
+      "description": "Menu items with name and price",
+      "required": false
+    },
+    "image_paths": {
+      "type": "array[string]",
+      "description": "Relative paths to restaurant images",
+      "required": true
+    },
+    "image_labels": {
+      "type": "array[string]",
+      "description": "Short label for each image",
+      "required": false
+    },
+    "wifi": {
+      "type": "boolean",
+      "description": "Has WiFi",
+      "required": false
+    },
+    "parking": {
+      "type": "boolean",
+      "description": "Has parking",
+      "required": false
+    },
+    "delivery": {
+      "type": "boolean",
+      "description": "Supports delivery",
+      "required": false
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number",
+      "required": false
+    }
+  }
+}

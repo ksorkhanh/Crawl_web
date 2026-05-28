@@ -1,0 +1,56 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== Virtual Environment =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== Dataset & Images (too large for git) =====
+dataset/images/
+dataset/raw/*.json
+dataset/processed/*.csv
+dataset/processed/*.json
+!dataset/processed/.gitkeep
+!dataset/raw/.gitkeep
+
+# ===== Embeddings (large binary files) =====
+embeddings/*.npy
+embeddings/*.pkl
+embeddings/*.json
+!embeddings/.gitkeep
+
+# ===== Model Cache =====
+.cache/
+models/cache/
+
+# ===== Environment =====
+.env
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs =====
+*.log
+logs/
