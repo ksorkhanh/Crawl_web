@@ -22,6 +22,9 @@ crawler:
   max_restaurants: 1000
   timeout_seconds: 30
   headless: true
+  dish_image_section_selector: ".menu-gallery img"   # CSS selector for dish images
+  max_dish_images: 3                               # Maximum dish images per restaurant
+  dish_request_delay_seconds: 1                    # Politeness delay between dish page requests
 
 # CLIP model settings
 clip:

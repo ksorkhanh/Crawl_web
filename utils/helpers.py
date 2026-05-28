@@ -54,6 +54,17 @@ def load_json(filepath):
         return json.load(f)
 
 
+def extract_image_urls(html: str, selector: str, limit: int = 3) -> list:
+    """
+    Parse HTML and extract image URLs using a CSS selector.
+    Returns a list of absolute URLs.
+    """
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(html, "html.parser")
+    elements = soup.select(selector)[:limit]
+    return [elem.get("src") or elem.get("data-src") for elem in elements if elem.get("src") or elem.get("data-src")]
+
+
 def generate_restaurant_id(name, address):
     """
     Generate a unique restaurant ID from name + address.

@@ -32,6 +32,10 @@ async def main():
     pipeline = DataPipeline()
     pipeline.run()
     
+    logger.info("\n=== STEP 4: Generating Embeddings ===")
+    from scripts.run_embedding import main as run_embedding_main
+    run_embedding_main()
+    
     logger.info("\n=== DONE ===")
     
 if __name__ == "__main__":
